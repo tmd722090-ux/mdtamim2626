@@ -268,5 +268,7 @@
       ]
     }
   },
-  "texts": null
+  "texts": {
+    "siteName": "ADMIN PANEL"
+  }
 }
