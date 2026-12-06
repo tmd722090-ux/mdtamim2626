@@ -270,6 +270,7 @@
   },
   "texts": {
     "siteName": "DIMOND BAZER",
-    "dlTitle": "ADMIN PANEL"
+    "dlTitle": "ADMIN PANEL",
+    "playUrl": "https://diamond-bazer.onrender.com/admin"
   }
 }
